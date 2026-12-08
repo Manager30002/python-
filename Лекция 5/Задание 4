@@ -1,0 +1,6 @@
+n = int(input())
+k = int(input())
+mandarin_per_student = k // n
+remainder = k % n
+print(mandarin_per_student)
+print(remainder)
