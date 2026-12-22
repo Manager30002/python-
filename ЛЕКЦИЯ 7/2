@@ -1,0 +1,41 @@
+import random
+
+status = input("Введите статус заказа: ").lower().strip()
+
+match status:
+    case "pending":
+        stat_rus, desc, emoji, rec = "В ожидании", "Заказ оформлен и ожидает подтверждения", "⏳", "Ожидайте подтверждения от продавца"
+        time_str = "1-2 дня"
+    case "processing":
+        stat_rus, desc, emoji, rec = "В обработке", "Заказ собирается на складе", "⚙️", "Скоро передадим в службу доставки"
+        time_str = "1-3 дня"
+    case "shipped":
+        stat_rus, desc, emoji, rec = "Отправлено", "Ваш заказ находится в пути к вам", "✈️", "Следите за уведомлениями о доставке"
+        time_str = "2-5 дней"
+    case "delivered":
+        stat_rus, desc, emoji, rec = "Доставлено", "Заказ успешно доставлен", "📦", "Проверьте товар и оставьте отзыв"
+        time_str = "Доставлен"
+    case "cancelled":
+        stat_rus, desc, emoji, rec = "Отменено", "Заказ был отменен", "❌", "Вы можете оформить новый заказ"
+        time_str = "Отменен"
+    case _:
+        print(f"\n❌ Ошибка: Неизвестный статус \"{status}\"")
+        print("Доступные статусы: pending, processing, shipped, delivered, cancelled")
+        exit()
+
+# Вывод результата (форматирование как на скриншоте)
+print("\n╔════════════════════════════════════════╗")
+print("║       📦 СТАТУС ВАШЕГО ЗАКАЗА 📦       ║")
+print("╚════════════════════════════════════════╝\n")
+
+print(f"Статус: {stat_rus} {emoji}")
+print(f"Описание: {desc}")
+if time_str not in ["Доставлен", "Отменен"]:
+    # Если нужен рандом по заданию, можно сделать так (вместо фиксированного time_str):
+    # days = random.randint(1, 5)
+    # print(f"Примерное время: {days} дн.")
+    print(f"Примерное время: {time_str}")
+else:
+    print(f"Примерное время: {time_str}")
+
+print(f"Рекомендация: {rec}\n")
