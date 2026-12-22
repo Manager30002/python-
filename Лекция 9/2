@@ -1,0 +1,13 @@
+count = 0
+found_alexandra = False
+name = input()
+while name != "":
+    if name == "Александра":
+        found_alexandra = True
+    elif name == "Левон":
+        break
+    elif found_alexandra:
+        count += 1
+
+    name = input()
+print(count)
