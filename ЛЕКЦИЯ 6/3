@@ -1,0 +1,10 @@
+col1 = int(input("Столбец 1-й клетки (1-8): "))
+row1 = int(input("Строка 1-й клетки (1-8): "))
+col2 = int(input("Столбец 2-й клетки (1-8): "))
+row2 = int(input("Строка 2-й клетки (1-8): "))
+sum1 = col1 + row1
+sum2 = col2 + row2
+if sum1 % 2 == sum2 % 2:
+    print("ДААА!!!")
+else:
+    print("НЕЕЕЕТ!!!")
