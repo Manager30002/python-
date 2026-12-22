@@ -1,0 +1,10 @@
+price = [ 1500, 500, 2000, 3500, 1000, 4500]
+
+max_price = max(price)
+min_price = min(price)
+total_sum = sum(price)
+avg_price = total_sum / len(price)
+print(f"Самый дорогой товар{max_price}")
+print(f"Самый дешевый товар{min_price}")
+print(f"Общая стоимость всех товаров: {total_sum}")
+print(f"Средняя цена товара: {avg_price}")
