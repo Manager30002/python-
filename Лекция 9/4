@@ -1,0 +1,20 @@
+n = input()
+count_tree = 0
+count_last = 0
+count_even = 0
+sum_more_five = 0
+prod_more_seven = 1
+count_0_5 = 0
+last_digit = n[-1]
+for digit in n:
+    d = int(digit)
+    if d == 3:
+        count_tree += 1
+    if digit == last_digit:
+        count_last += 1
+    if d % 2 == 0:
+            count_even += 1
+    if d > 5:
+        sum_more_five += d
+    if d > 7:
+        prod_more_seven *=
